@@ -1,0 +1,4 @@
+# Keep GitHub language stats focused on the team's own code
+Assets/AssetStore/** linguist-vendored
+"Assets/TextMesh Pro/**" linguist-vendored
+Assets/InputSystem/InputSystem_Actions.cs linguist-generated
